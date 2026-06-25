@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Q1",
+    "type": "Knowledge/RAG",
+    "query": "What is the Rule of Zero in Modern C++?"
+  },
+  {
+    "id": "Q2",
+    "type": "Tool/Compiler",
+    "query": "Analyze this C++ snippet: \nint main() {\n  auto ptr = std::make_unique<int>(10);\n  std::cout << *ptr << std::endl;\n  return 0;\n}"
+  },
+  {
+    "id": "Q3",
+    "type": "Tool/CMake",
+    "query": "Generate a modern CMakeLists.txt for a C++20 project named 'High-Frequency Limit Order Matching Engine'."
+  },
+  {
+    "id": "Q4",
+    "type": "Knowledge/RAG",
+    "query": "Why did modern C++ introduce std::byte (C++17) and std::bit_cast (C++20)?"
+  },
+  {
+    "id": "Q5",
+    "type": "Knowledge/RAG",
+    "query": "Explain the PIMPL (Pointer to IMPLementation) idiom. What problem does it solve?"
+  },
+  {
+    "id": "Q6",
+    "type": "Knowledge/RAG",
+    "query": "What is the difference between std::unique_ptr and std::shared_ptr, and when should I use each?"
+  },
+  {
+    "id": "Q7",
+    "type": "Knowledge/CMake",
+    "query": "In Modern CMake, why is target_include_directories preferred over include_directories?"
+  },
+  {
+    "id": "Q8",
+    "type": "Tool/Compiler",
+    "query": "Analyze this C++ snippet for errors: \nvoid doWork() {}\nint main() {\n  std::thread t(doWork);\n  t.join();\n  return 0;\n}"
+  },
+  {
+    "id": "Q9",
+    "type": "Knowledge/Fallback",
+    "query": "What is Type Punning in C++ and why are unions bad for it?"
+  },
+  {
+    "id": "Q10",
+    "type": "Knowledge/RAG",
+    "query": "Explain how std::move works under the hood. Does it actually move anything?"
+  }
+]
