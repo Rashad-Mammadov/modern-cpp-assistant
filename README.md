@@ -31,13 +31,13 @@ To run this project locally, you will need the following installed on your syste
 1. **Clone the repository:**
 
    ```bash
-   git clone <your-repository-url>
-   cd modern-cpp-assistant
+   git clone -b master https://github.com/Rashad-Mammadov/modern-cpp-assistant.git
    ```
 
 2. **Set up a Python Virtual Environment:**
 
    ```bash
+   cd modern-cpp-assistant
    python3 -m venv venv
    source venv/bin/activate  # On Windows use: venv\Scripts\activate
    ```
