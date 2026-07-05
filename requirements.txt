@@ -1,0 +1,7 @@
+fastmcp 
+mcp 
+litellm 
+chromadb 
+sentence-transformers 
+langchain-huggingface 
+beautifulsoup4
